@@ -58,7 +58,7 @@ independently.
 
 ### **1.5 Board Layout and Reference Designators** {.section-page}
 
-![](../../../hardware/resources/unit_topology_v_3_1_0_ue0098_temt6000_ambient_light_sensor.png){width=7.0in}
+![](../../../hardware/resources/unit_topology_v_3_1_0_ue0098_temt6000_ambient_light_sensor.png){width=6.2in}
 
 **Figure 1.1 — Location of components and reference designators on the top and
 bottom sides of the PCB.**
@@ -92,12 +92,12 @@ and to the released schematic for circuit-level information.
 
 ### **1.5 Board Views** {.section-page}
 
-![](../../../hardware/resources/unit_top_v_0_3_1_ue0098_temt6000.png){width=2.35in}
+![](../../../hardware/resources/unit_top_v_0_3_1_ue0098_temt6000.png){width=4.25in}
 
 The top view shows the direct sensor contacts, controller, sensor, mounting
 hole, indicator circuitry, and the factory-populated I2C connector.
 
-![](../../../hardware/resources/unit_btm_v_0_3_1_ue0098_temt6000.png){width=2.35in}
+![](../../../hardware/resources/unit_btm_v_0_3_1_ue0098_temt6000.png){width=1.6in}
 
 The bottom view shows the I2C connection points, reserved expansion pads,
 factory service markings, and the optional horizontal connector positions.

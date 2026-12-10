@@ -20,7 +20,7 @@ connected to the same I2C bus.
 
 ### **4.2 Signal and I2C Connection Guide** {.page-break}
 
-![](../assets/temt6000_sig_i2c.png){width=6.8in}
+![](../assets/temt6000_sig_i2c.png){width=5.8in}
 
 **Figure 4.1 — Direct analog and I2C connection groups.** The direct contacts
 provide `SIG`, `GND`, and `VCC`; the populated I2C connector provides `SCL`,

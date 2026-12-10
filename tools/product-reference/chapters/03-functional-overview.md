@@ -11,7 +11,7 @@ through DevLab Device Protocol (DDP) v1.0.
 
 ### **3.1 Functional Block Diagram** {.section-page}
 
-![](../assets/block_diagram.png){width=7.1in}
+![](../assets/block_diagram.png){width=6in}
 
 **Figure 3.1 — Functional signal and control paths.** Ambient light changes the
 TEMT6000 output. The signal is available at `SIG` and is also acquired by the
@@ -54,6 +54,11 @@ stability:
 | 16 | 320 ms | Stable ambient-light monitoring |
 | 24 | 480 ms | Maximum available smoothing |
 
+For response-time checks, use a repeatable illumination step and record the
+time until the reading settles. The averaging window controls how long old
+samples remain in the result. A shorter host poll interval can observe the
+intermediate samples, but it does not make the controller acquire them faster.
+
 The result is a relative ADC reading, not a calibrated lux measurement.
 Quantitative lux measurements require calibration in the final enclosure and
 optical arrangement.
@@ -64,7 +69,7 @@ The I2C host always initiates communication. The 7-bit I2C address selects the
 module, while the one-byte DDP selector identifies the requested function.
 These are independent values.
 
-![](../assets/ddp_operation.png){width=7.1in}
+![](../assets/ddp_operation.png){width=6in}
 
 **Figure 3.2 — DDP command and response over I2C.** The host writes one DDP
 selector, issues STOP, waits 2–5 ms, and then reads the documented number of

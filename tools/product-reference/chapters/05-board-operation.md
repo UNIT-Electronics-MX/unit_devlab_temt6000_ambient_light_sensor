@@ -20,7 +20,7 @@ Pulsar RP2350 host boards.
 3. Select the current release and click **Install**.
 4. Allow Arduino IDE to install the `DevLabDDP` dependency when prompted.
 
-![](../assets/temt6000_library.png){width=2.8in}
+![](../assets/temt6000_library.png){width=2.6in}
 
 **Figure 5.1 — DevLab_TEMT6000 in Arduino Library Manager.** The installed
 package provides the TEMT6000 examples and installs the DDP communication
