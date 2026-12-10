@@ -29,7 +29,7 @@ available sample; it does not trigger a new light measurement. The direct
 analog output may be used independently for development, comparison, or
 application-specific calibration.
 
-### **3.3 Digital Light Measurement** {.page-break}
+### **3.3 Digital Light Measurement**
 
 The onboard ADC produces an unsigned 12-bit value. A higher value represents a
 higher sensor output under the actual supply, optical, and mechanical
@@ -63,7 +63,7 @@ The result is a relative ADC reading, not a calibrated lux measurement.
 Quantitative lux measurements require calibration in the final enclosure and
 optical arrangement.
 
-### **3.4 I2C Communication Model** {.page-break}
+### **3.4 I2C Communication Model**
 
 The I2C host always initiates communication. The 7-bit I2C address selects the
 module, while the one-byte DDP selector identifies the requested function.
