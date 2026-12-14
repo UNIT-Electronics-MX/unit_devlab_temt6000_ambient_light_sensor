@@ -16,18 +16,4 @@ not derive additional dimensions by scaling the image.
 
 ### **6.2 Integration Clearances** {.section-page}
 
-Leave optical clearance around the transparent TEMT6000 sensor package and its
-field of view. Provide connector insertion and cable bend clearance at the
-populated I2C connector and at any optional connector position that will be
-assembled. Keep conductive fasteners away from contacts and factory service
-points, and avoid enclosure features that shadow the sensor or indicators.
-
-### **6.3 Mechanical Data Not Specified**
-
-- Board thickness, dimensional tolerances, and finished mass
-- Unannotated feature coordinates and edge clearances
-- Optional connector population variants and mating-part numbers
-- Connector insertion envelope, retention force, and cable bend radius
-- Maximum top- and bottom-side component heights
-- Optical axis, keep-out cone, and enclosure-window specification
-- Reserved expansion-pad and factory service-point coordinates
+The transparent sensor requires an unobstructed field of view. The populated and optional connector positions require cable bend clearance. Fasteners remain clear of the contacts and factory service points.

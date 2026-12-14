@@ -1,9 +1,6 @@
-## **4 Connectors & Pinouts**
+## **4 Connectors and Pinouts**
 
-The user-accessible interfaces are described below by module function. The
-released documentation does not provide controlled contact numbers or a
-mating-connector part number, so the signal order must be checked against the
-connector orientation before producing a harness.
+The direct contacts and I2C connectors share the supply and ground. The orientation of each connector determines the physical pin order.
 
 ### **4.1 General Pinout** {.section-page}
 
@@ -11,7 +8,7 @@ connector orientation before producing a harness.
 |---|---|---|
 | Direct sensor contacts | `VCC`, `GND`, `SIG` | Module power and direct access to the TEMT6000 analog signal |
 | I2C connection positions | `GND`, `VCC`, `SDA`, `SCL` | Power and digital communication over the common I2C bus |
-| Reserved expansion pads | Reserved | No current application assignment; electrical limits are not specified |
+| Reserved expansion pads | Reserved | Reserved for expansion |
 
 The PCB has three physical I2C connection positions. One connector is
 populated by default, and two additional horizontal positions accept optional
@@ -33,7 +30,7 @@ board.
 |---|---|---|
 | `VCC` | Power | Module supply; nominal 3.3 V or 5 V operation |
 | `GND` | Power | Common power and signal reference |
-| `SIG` / `SIGNAL` | Analog | Direct light-dependent sensor signal; current transfer function unspecified |
+| `SIG` / `SIGNAL` | Analog | Direct light-dependent sensor signal |
 
 These three contacts are shown at the end opposite the populated I2C
 connector. `SIG` provides direct access to the TEMT6000 analog signal; it is
@@ -60,13 +57,13 @@ and there is no separate user-accessible SWD connector.
 
 ### **4.5 Auxiliary and Factory Service Functions**
 
-| Function | Documented role | Qualification status |
+| Function | Documented role | Use |
 |---|---|---|
-| Reserved expansion pad 1 | Reserved connection | No current application assignment; electrical limits unspecified |
-| Reserved expansion pad 2 | Reserved connection | No current application assignment; electrical limits unspecified |
+| Reserved expansion pad 1 | Reserved connection | Reserved for expansion |
+| Reserved expansion pad 2 | Reserved connection | Reserved for expansion |
 | Controller reset | Factory service function | Manufacturer programming and factory diagnostics only |
 
-Programming, debugging, and reset are intended primarily for development, manufacturing, and service purposes. Currently, user firmware programming is not supported or documented. During programming or diagnostics, I2C must be inactive and other bus devices must be isolated from the shared signals.
+Programming, debugging and reset are factory functions. The I2C bus remains inactive during factory programming.
 
 ### **4.6 Indicators and I2C Bridge**
 

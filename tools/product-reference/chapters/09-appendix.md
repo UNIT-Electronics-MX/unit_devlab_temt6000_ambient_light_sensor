@@ -2,11 +2,7 @@
 
 ### **9.1 Current V2.0.0 Schematic** {.section-page}
 
-The current schematic is documented in
-`hardware/unit_sch_v_2_0_0_ue0098_temt6000.pdf`. It documents the
-controller-based V0.3.1 board, including the reference controller, TEMT6000
-analog stage, I2C interfaces, status indicators, test points, and optional
-connectors.
+The TEMT6000 output feeds the controller ADC and the direct signal header.
 
 ![](../../../hardware/resources/unit_schematic_v_2_0_0_ue0098_temt6000.png){width=6.2in}
 
@@ -35,11 +31,3 @@ and debugging interface; there is no separate user-accessible SWD connector.
 | Product Reference | Version 1.1.0 |
 | Publication date | 2026-08-31 |
 | Interfaces | Three I2C connection positions on one bus; `VCC`/`GND`/`SIG` header; reserved expansion pads; shared factory programming/debug signals |
-
-### **9.3 Technical Data Not Specified in This Revision**
-
-- Complete-module absolute-maximum ratings and current consumption
-- I2C pull-up values and validated bus-loading limits
-- Direct `SIG` output range, loading characteristics, and ADC guidance
-- Mechanical tolerances, board thickness, component heights, and finished mass
-- Module-level optical, electrical, environmental, and EMC characterization
